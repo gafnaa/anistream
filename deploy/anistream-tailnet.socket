@@ -1,0 +1,11 @@
+[Unit]
+Description=AniStream private relay on Ubuntu Tailscale address
+Wants=tailscaled.service
+After=tailscaled.service
+
+[Socket]
+ListenStream=100.109.92.86:5178
+FreeBind=true
+
+[Install]
+WantedBy=sockets.target
