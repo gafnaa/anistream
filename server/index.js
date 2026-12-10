@@ -486,6 +486,7 @@ if (process.env.NODE_ENV === 'production') {
   });
 }
 
-app.listen(PORT, () => {
-  console.log(`\n  ▶ AniStream API on http://localhost:${PORT}\n`);
+const HOST = process.env.HOST || '0.0.0.0';
+app.listen(PORT, HOST, () => {
+  console.log(`\n  ▶ AniStream API on http://${HOST}:${PORT}\n`);
 });
