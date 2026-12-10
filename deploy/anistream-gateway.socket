@@ -1,0 +1,10 @@
+[Unit]
+Description=AniStream legacy gateway listener on waf-server
+Wants=tailscaled.service
+After=tailscaled.service
+
+[Socket]
+ListenStream=127.0.0.1:5178
+
+[Install]
+WantedBy=sockets.target
