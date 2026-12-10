@@ -51,7 +51,7 @@
               "arm64-v8a"
             ],
             "enableMinifyInReleaseBuilds": true,
-        "extraProguardRules": "-keep class * extends androidx.room.RoomDatabase { <init>(); }\n-keep class androidx.work.impl.WorkDatabase_Impl { *; }",
+            "extraProguardRules": "-keep class * extends androidx.room.RoomDatabase { <init>(); }\n-keep class androidx.work.impl.WorkDatabase_Impl { *; }",
             "enableShrinkResourcesInReleaseBuilds": true,
             "useLegacyPackaging": true
           }
@@ -78,7 +78,8 @@
           "color": "#E11D48",
           "defaultChannel": "new-episodes"
         }
-      ]
+      ],
+      "expo-image"
     ],
     "experiments": {
       "typedRoutes": true,
